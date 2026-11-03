@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open a PDF, highlight and comment on it, and download the annotated copy. Files never leave your device.">
+  <meta name="referrer" content="no-referrer">
+  <title>PDF Annotator</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="modulepreload" href="vendor/embedpdf/embedpdf.js">
+</head>
+<body>
+  <a class="skip-link" href="#viewer">Skip to document</a>
+
+  <header class="bar">
+    <div class="bar-title">
+      <span class="app-name" data-app-name>PDF Annotator</span>
+      <span class="owner" data-owner hidden></span>
+    </div>
+
+    <div class="bar-name">
+      <label for="name-header">Your name</label>
+      <input id="name-header" class="name-input" type="text" autocomplete="name" spellcheck="false" maxlength="60" data-name-input>
+    </div>
+
+    <div class="bar-actions">
+      <p class="save-status" role="status" aria-live="polite" data-status></p>
+      <a class="link" data-help-link hidden target="_blank" rel="noopener">Help</a>
+      <button type="button" class="btn btn-quiet" data-open>Open PDF</button>
+      <button type="button" class="btn btn-solid" data-download disabled>
+        Download<span class="wide-only"> annotated PDF</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div id="viewer" class="viewer" tabindex="-1" aria-label="PDF document"></div>
+
+    <section class="landing" data-landing aria-labelledby="landing-title">
+      <div class="sheet" data-drop-zone>
+        <h1 id="landing-title" class="headline"><mark>Mark up a PDF without uploading it</mark></h1>
+        <p class="lede">The file stays on this device. Nothing you open here is sent to a server.</p>
+
+        <div class="field">
+          <label for="name-landing">Your name</label>
+          <input id="name-landing" class="name-input" type="text" autocomplete="name" spellcheck="false" maxlength="60" aria-describedby="name-hint" data-name-input>
+          <p id="name-hint" class="hint">Shown on every comment you add, so your tutor knows who wrote it.</p>
+        </div>
+
+        <div class="choose">
+          <button type="button" class="btn btn-solid btn-large" data-open>Choose a PDF</button>
+          <span class="or-drop">or drop one anywhere on this page</span>
+        </div>
+
+        <p class="error" role="alert" data-error hidden></p>
+
+        <ol class="steps">
+          <li><strong>Open</strong> the PDF you've been given.</li>
+          <li><strong>Highlight, underline, draw or add notes.</strong> Select text to highlight it, or pick a tool from the toolbar.</li>
+          <li><strong>Download the annotated copy</strong> and send it to your tutor. They can read your comments in Acrobat, Edge, Preview or any PDF reader.</li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="drop-overlay" data-drop-overlay hidden aria-hidden="true">
+      <p>Drop to open</p>
+    </div>
+  </main>
+
+  <input type="file" accept="application/pdf,.pdf" data-file-input hidden>
+
+  <noscript>
+    <p class="noscript">This tool needs JavaScript to run. Turn it on in your browser settings, or open the PDF in your usual PDF reader.</p>
+  </noscript>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

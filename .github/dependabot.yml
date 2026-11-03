@@ -1,0 +1,16 @@
+# Opens a pull request when the viewer or the deploy actions have updates.
+# Merging the PR redeploys the site with the new version.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      embedpdf:
+        patterns: ["@embedpdf/*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

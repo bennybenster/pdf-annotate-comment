@@ -1,5 +1,5 @@
 # pdf-annotate-comment
-This is a small online tool to allow users to read, annotate, and comment on PDF files.
+This is a small online tool to allow users to read, annotate, and comment on PDF files. It was made with the support of Claude.AI
 
 Files are stored in the browser; no information is shared with anyone.
 

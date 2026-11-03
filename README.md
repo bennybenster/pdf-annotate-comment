@@ -3,6 +3,8 @@ This is a small online tool to allow users to read, annotate, and comment on PDF
 
 Files are stored in the browser; no information is shared with anyone.
 
+The page is hosted on GitHub Pages and Cloudflare Pages
+
 ## Third-party software
 
 The built site ships the following open-source components. Their licence texts are copied into `vendor/licenses/` on every build.

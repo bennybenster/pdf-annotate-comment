@@ -3,7 +3,7 @@ This is a small online tool to allow users to read, annotate, and comment on PDF
 
 Files are stored in the browser; no information is shared with anyone.
 
-The page is hosted on [GitHub Pages](https://github.com/bennybenster/pdf-annotate-comment/deployments/github-pages) and Cloudflare Pages
+The page is hosted on [GitHub Pages](https://bennybenster.github.io/pdf-annotate-comment/) and [Cloudflare Pages](https://small-pdf.pages.dev/)
 
 ## Third-party software
 

@@ -10,7 +10,7 @@
     "start": "node scripts/build.mjs && node scripts/serve.mjs"
   },
   "dependencies": {
-    "@embedpdf/core": "2.15.1",
+    "@embedpdf/core": "3.4.0",
     "@embedpdf/pdfium": "2.15.1",
     "@embedpdf/snippet": "2.15.1",
     "@embedpdf/fonts-arabic": "1.0.0",
